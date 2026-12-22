@@ -15,6 +15,8 @@ import assets  # noqa: E402
 import pages_services  # noqa: E402
 import services_a  # noqa: E402
 import services_b  # noqa: E402
+import pages_locations  # noqa: E402
+import locations_data  # noqa: E402
 
 
 def write(rel, content, mode="w"):
@@ -39,7 +41,8 @@ def main():
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
     svc_pages = [pages_services.render(p) for p in services_a.PAGES + services_b.PAGES]
-    for d in [home] + svc_pages + [fn() for fn in pages_support.ALL]:
+    loc_pages = [pages_locations.render(p) for p in locations_data.PAGES] + [pages_locations.hub(locations_data.PAGES)]
+    for d in [home] + svc_pages + loc_pages + [fn() for fn in pages_support.ALL]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):
             built.append(d["url"])
@@ -47,6 +50,7 @@ def main():
     # sitemap: only pages that exist
     prio = {"/": "1.0", "/services/": "0.8"}
     prio.update({d["url"]: "0.9" for d in svc_pages})
+    prio.update({d["url"]: "0.8" for d in loc_pages})
     urls = "".join(
         f"<url><loc>{DOMAIN}{u}</loc><lastmod>{LAST_REVIEWED_ISO}</lastmod><priority>{prio.get(u, '0.3')}</priority></url>"
         for u in built)

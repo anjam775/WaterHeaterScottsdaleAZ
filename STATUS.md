@@ -7,10 +7,10 @@
 
 | | Step | State |
 |---|---|---|
-| Previous | Step 8a: Build 2, Part A — 5 service pages | Done |
-| Current | Step 8b: Build 2, Part B — gas, electric, recirculation, heat pump, expansion tank & relief valve | Done, audit 0 issues |
-| Next | Step 9: Build 3 — locations hub + 9 location pages | Ready to start |
-| Coming | Step 10: Build 4 — glossary, blog hub, 12 blog posts | After Build 3 |
+| Previous | Step 8b: Build 2, Part B — 5 service pages | Done |
+| Current | Step 9: Build 3 — locations hub + 9 location pages | Done, audit 0 issues |
+| Next | Step 10: Build 4 — glossary, blog hub, 12 blog posts | Ready to start |
+| Coming | Step 11: final audit, phone swap, Resend setup, Cloudflare Pages deploy | After Build 4 |
 
 ## Build progress
 
@@ -19,8 +19,8 @@
 | Build 1 | Home, services hub, about, contact (form), thank-you, disclaimer, editorial policy, privacy, terms, accessibility, 404, robots.txt, sitemap.xml, _headers, _redirects, icons, social image, `/api/lead` function | **Done** (2026-12-21) |
 | Build 2 | Part A (5 pages): replacement, tankless installation, tankless repair, flush & descaling, leak repair | **Done** (2026-12-21) |
 | Build 2 | Part B (5 pages): gas, electric, recirculation, heat pump, expansion tank & relief valve | **Done** (2026-12-21) |
-| Build 3 | Locations hub + 9 location pages | Next |
-| Build 4 | Glossary, blog hub, 12 blog posts | Not started |
+| Build 3 | Locations hub + 9 location pages | **Done** (2026-12-21) |
+| Build 4 | Glossary, blog hub, 12 blog posts | Next |
 | Launch | Final audit (0 broken links), phone swap, Resend setup, Cloudflare Pages deploy, GSC/Bing/analytics | Not started |
 
 ## Working rules
@@ -32,7 +32,7 @@
 - Build: `python3 _src/build.py` writes the site to `/public`. Audit: `python3 _src/audit.py`.
 - Cloudflare Pages: connect the repo, leave the build command empty, set the build output directory to `public`. The `functions/` folder at the repo root deploys the `/api/lead` form handler.
 - Cloudflare variables for the form: RESEND_API_KEY (secret), LEAD_TO_EMAIL, LEAD_FROM_EMAIL (sender on a Resend-verified domain).
-- Do not deploy publicly before Build 3: location links 404 until then (blog and glossary links until Build 4).
+- Deployable now if needed: only /blog/, the 12 planned posts and /glossary/ return 404 until Build 4.
 
 ## Open items (owner)
 - Real phone number (placeholder (800) 555-0199).

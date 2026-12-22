@@ -21,8 +21,8 @@ A running log of every step on this project. Each entry records what was done, t
 | 7 | Build 1: home, services hub, about, contact (form), legal pages, technical files | Done | 2026-12-21 |
 | 8a | Build 2, Part A: 5 service pages | Done | 2026-12-21 |
 | 8b | Build 2, Part B: 5 service pages | Done | 2026-12-21 |
-| 9 | Build 3: locations hub + 9 location pages | **Next** | – |
-| 10 | Build 4: glossary, blog hub, blog posts | Coming | – |
+| 9 | Build 3: locations hub + 9 location pages | Done | 2026-12-21 |
+| 10 | Build 4: glossary, blog hub, blog posts | **Next** | – |
 | 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | Coming | – |
 | 12 | Google Search Console, Bing Webmaster Tools, analytics | Coming | – |
 
@@ -101,6 +101,20 @@ A running log of every step on this project. Each entry records what was done, t
 - **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
 - **Semrush units:** 0 billed for Part B (all five returned no data); about 46,030 left.
 - **Expected 404s:** locations hub and 9 location pages, blog posts and glossary until Builds 3–4.
+
+### Step 9: Build 3 — locations hub + 9 location pages (2026-12-21) — Done
+- **Pages:** /locations/ (hub with an area comparison table) and /locations/old-town-south-scottsdale/, /mccormick-ranch-gainey-ranch-scottsdale-ranch/, /kierland-grayhawk-dc-ranch/, /north-scottsdale-troon-pinnacle-peak/, /paradise-valley/, /fountain-hills/, /arcadia-phoenix/, /tempe/, /cave-creek/.
+- **Template:** new `_src/pages_locations.py` (criteria Part 5: H1, lead with real places + zips, quick answer, "why different" section, local problems table linking services, local tips, topic section, CTA, 4 FAQs incl. "Do you cover all of…", all 10 service cards with keyword H2, nearby areas, sources). Page data in `_src/locations_data.py`, each page written from scratch.
+- **Local facts verified (primary sources):** City of Scottsdale hardness bands by area; EPCOR Paradise Valley Water District; EPCOR Chaparral City district (about 14,260 connections in Fountain Hills and parts of Scottsdale; CAP water + groundwater); City of Tempe water data (hardness average 15 gpg, range 6.4–18.1); Town of Cave Creek water (CAP surface water, no town wells in use, some private wells); City of Phoenix permit rule (DIY electric water heater replacement needs a permit; none with a licensed contractor) and Phoenix hard-water note (up to 20 gpg in Arizona).
+- **Angles per page:** South Scottsdale = hardest water, 1950s–70s homes, condos; Ranch communities = 1970s–80s, closets, HOAs, expansion tanks; Kierland/Grayhawk/DC Ranch = large homes, tankless, recirculation, Phoenix/Scottsdale line; North Scottsdale = custom homes, seasonal vacancy, propane; Paradise Valley = estates, EPCOR, town permits; Fountain Hills = EPCOR, hillside pressure; Arcadia = remodels, Phoenix rules; Tempe = rentals, condos, Tempe water; Cave Creek = wells, propane, large lots.
+- **Uniqueness (5-word shingles, page content before the auto service cards):** 88–94% unique on every page (rule: 60%+).
+- **Length:** 957–1,173 words per page as counted by the audit (rule 800–1,200); 635–833 words of page-specific content before the auto service cards.
+- **In-text inbound links:** 3–6 per location page (rule: 3+).
+- **Schema:** WebPage + Service (areaServed City/Place inside Maricopa County or Phoenix) + BreadcrumbList + FAQPage; hub CollectionPage + ItemList.
+- **Site-wide fix:** shortened the "Last reviewed" notes and one cost line so no 14+ word passage repeats across pages.
+- **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
+- **Semrush units:** 0 (location volumes from the plan research); about 46,030 left.
+- **Expected 404s:** /blog/, 12 planned blog posts and /glossary/ until Build 4. The site can now be deployed if needed; only blog and glossary links would 404.
 
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).

@@ -57,7 +57,7 @@ def render(p):
 {cta_box(*p['cta3'])}
 {faq_html(p['faqs'], name + ' questions')}
 <section class="sources"><h2>Sources</h2><ul>{sources}</ul>
-<p class="reviewed">Last reviewed {LAST_REVIEWED}. This page is general information, not professional plumbing, gas, electrical, legal or insurance advice. Read the <a href="/editorial-policy/">editorial policy</a>.</p></section>
+<p class="reviewed">Last reviewed {LAST_REVIEWED}. General information only. See the <a href="/editorial-policy/">editorial policy</a>.</p></section>
 <h2>Related water heater services</h2>
 <div class="cards">{related}</div>
 <h2>{esc(p['short'])} near you</h2>

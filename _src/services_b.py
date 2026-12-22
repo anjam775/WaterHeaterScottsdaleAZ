@@ -404,7 +404,7 @@ PAGES.append(dict(
         ("Condensate", "a drain line or a condensate pump."),
         ("Location", "closet installs may need ducting or a louvered door."),
         ("Rebates", "SRP's rebate lowers the net cost for eligible customers."),
-        ("Permit and removal", "the City of Scottsdale permit and haul-away of the old tank."),
+        ("Permit and disposal", "the city permit, plus removing and recycling the old heater."),
     ],
     diy_h="DIY or call a provider?",
     diy={"ok": ["Measuring the space and checking for a nearby drain", "Checking your SRP or APS account and rebate eligibility",
