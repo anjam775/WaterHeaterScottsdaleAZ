@@ -14,6 +14,7 @@ import pages_support  # noqa: E402
 import assets  # noqa: E402
 import pages_services  # noqa: E402
 import services_a  # noqa: E402
+import services_b  # noqa: E402
 
 
 def write(rel, content, mode="w"):
@@ -37,7 +38,7 @@ def main():
 
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
-    svc_pages = [pages_services.render(p) for p in services_a.PAGES]
+    svc_pages = [pages_services.render(p) for p in services_a.PAGES + services_b.PAGES]
     for d in [home] + svc_pages + [fn() for fn in pages_support.ALL]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):

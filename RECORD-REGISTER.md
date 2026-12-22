@@ -20,8 +20,8 @@ A running log of every step on this project. Each entry records what was done, t
 | 6 | Owner answers the plan's open decisions and approves PLAN.md | Done | 2026-12-21 |
 | 7 | Build 1: home, services hub, about, contact (form), legal pages, technical files | Done | 2026-12-21 |
 | 8a | Build 2, Part A: 5 service pages | Done | 2026-12-21 |
-| 8b | Build 2, Part B: 5 service pages | **Next** | – |
-| 9 | Build 3: locations hub + 9 location pages | Coming | – |
+| 8b | Build 2, Part B: 5 service pages | Done | 2026-12-21 |
+| 9 | Build 3: locations hub + 9 location pages | **Next** | – |
 | 10 | Build 4: glossary, blog hub, blog posts | Coming | – |
 | 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | Coming | – |
 | 12 | Google Search Console, Bing Webmaster Tools, analytics | Coming | – |
@@ -89,6 +89,18 @@ A running log of every step on this project. Each entry records what was done, t
 - **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
 - **Semrush units:** 400 for Part A (about 46,030 left).
 - **Expected 404s:** Part B service pages, locations, blog posts and glossary until later builds.
+
+### Step 8b: Build 2, Part B — 5 service pages (2026-12-21) — Done
+- **Pages:** /services/gas-water-heater-repair/, /services/electric-water-heater-repair/, /services/hot-water-recirculation-pump/, /services/heat-pump-water-heater/, /services/expansion-tank-relief-valve/. Page data in `_src/services_b.py`.
+- **Benchmark:** Semrush had **no data** for the top 10 of "gas water heater repair scottsdale", "electric water heater repair scottsdale", "hot water recirculation pump scottsdale", "heat pump water heater scottsdale" and "water heater expansion tank scottsdale". Per the criteria rule, the pages were benchmarked against the main Scottsdale water heater results (strongest competitor about 1,500 words) and built from primary sources.
+- **New primary sources:** U.S. DOE heat pump water heater page (2–3x more efficient than electric resistance; 40–90 °F space; 1,000 cubic feet of air); SRP rebate page ($500; ENERGY STAR, UEF ≥ 2.8; SRP service over a year; Arizona-licensed residential plumbing contractor; submit within 6 months; once every 10 years; no new construction; install by April 30, 2027); Southwest Gas safety page; DOE hot water use page.
+- **Gaps covered:** thermocouple vs thermopile, FVIR flame arrestor and thermal cutoff, backdrafting and carbon monoxide, power-vent fan and pressure switch, natural gas vs propane (city handout), element/thermostat sequence, high-limit (ECO) reset, dry-fire, low-watt-density elements, dedicated return vs crossover valve, timers/aquastats/on-demand, heat pump operating range in hot garages, condensate, 120-volt models, thermal expansion and closed systems, expansion tank bladder and precharge, T&P rating (~150 psi / 210 °F), 80 psi regulator threshold, water hammer.
+- **Term coverage:** gas 18/18, electric 17/17, recirculation 16/16, heat pump 19/19, expansion tank 16/16.
+- **Length (content before sources/auto sections):** gas 1,628; heat pump 1,596; expansion tank 1,351; electric 1,337; recirculation 1,303. All within or near the 1,000–1,500 rule and above the strongest competitor where the topic needs it.
+- **Site-wide fix:** removed two repeated 14+ word passages (a template estimate sentence and one service card line) to meet the "no duplicate paragraphs" rule.
+- **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
+- **Semrush units:** 0 billed for Part B (all five returned no data); about 46,030 left.
+- **Expected 404s:** locations hub and 9 location pages, blog posts and glossary until Builds 3–4.
 
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).

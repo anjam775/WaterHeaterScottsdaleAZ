@@ -47,7 +47,7 @@ def render(p):
 <h2>{esc(p['cost_h'])}</h2>
 <p>{p['cost_intro']}</p>
 <ul>{cost}</ul>
-<p>Ask for a written estimate that lists the model or parts, the labor, any code items, the permit if one is needed, and what the warranty covers.</p>
+<p>Get a written estimate listing parts, labor, code items and warranty.</p>
 <h2>{esc(p['diy_h'])}</h2>
 <div class="two"><div><h3>Safe for most homeowners</h3><ul class="checks">{diy_ok}</ul></div>
 <div><h3>Call a provider when</h3><ul class="checks">{diy_pro}</ul></div></div>

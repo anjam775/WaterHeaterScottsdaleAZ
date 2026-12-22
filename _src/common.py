@@ -35,7 +35,7 @@ SERVICES = [
     ("water-heater-replacement", "Water Heater Replacement & Installation",
      "Replace a failing tank, size the new heater and handle the Scottsdale permit."),
     ("tankless-water-heater-installation", "Tankless Water Heater Installation",
-     "Convert from a tank to tankless, sized by flow rate, gas line and venting."),
+     "Switch from a tank to tankless, sized by flow, gas line and venting."),
     ("tankless-water-heater-repair", "Tankless Water Heater Repair",
      "Error codes, ignition failures, flow sensors and cold-water bursts."),
     ("water-heater-flush-descaling", "Water Heater Flush & Tankless Descaling",
