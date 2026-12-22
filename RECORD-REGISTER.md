@@ -23,8 +23,8 @@ A running log of every step on this project. Each entry records what was done, t
 | 8b | Build 2, Part B: 5 service pages | Done | 2026-12-21 |
 | 9 | Build 3: locations hub + 9 location pages | Done | 2026-12-21 |
 | 10a | Build 4, Part A: blog hub, glossary, 4 posts | Done | 2026-12-21 |
-| 10b | Build 4, Part B: 4 posts | **Next** | – |
-| 10c | Build 4, Part C: 4 posts | Coming | – |
+| 10b | Build 4, Part B: 4 posts | Done | 2026-12-21 |
+| 10c | Build 4, Part C: 4 posts | **Next** | – |
 | 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | Coming | – |
 | 12 | Google Search Console, Bing Webmaster Tools, analytics | Coming | – |
 
@@ -138,6 +138,24 @@ A running log of every step on this project. Each entry records what was done, t
 - **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
 - **Semrush units:** about 2,800 for Part A (400 SERP + 2,400 questions). Balance now about 37,760; it dropped by about 5,500 between Part A of Build 2 and this step, which may be use elsewhere on the account.
 - **Expected 404s:** 8 planned posts (Parts B and C).
+
+### Step 10b: Build 4, Part B — 4 posts (2026-12-21) — Done
+- **Posts:** `_src/posts_b.py`.
+
+| Post | Keyword (vol/KD) | Top 10 | Strongest competitor (est.) | Our count | Money page |
+|---|---|---|---|---|---|
+| /blog/scottsdale-water-heater-permit/ | do you need a permit to replace a water heater (480/1) | Reddit, Phil Barnett Plumbing, Facebook, Texas Quality Plumbing, Building Code Forum, Indiana Permits, Griffith, Watters, JustAnswer, a city code library | Phil Barnett ~1,100 | 1,511 | Replacement |
+| /blog/pilot-light-keeps-going-out/ | water heater pilot light keeps going out (1,300/25) | Quora, YouTube ×3, Reddit, Aqua Temp, JustAnswer, Facebook ×3 | Aqua Temp ~600 | 1,566 | Gas repair |
+| /blog/hot-water-smells-like-rotten-eggs/ | hot water smells like rotten eggs (1,300/14) | Reddit, Koala Cooling, Minnesota Dept. of Health, TLC Plumbing, Culligan, YouTube, Stack Exchange, Nick's Plumbing, US Water Heater Pro, Quora | Minnesota Dept. of Health ~1,500 | 1,546 | Flush & anode |
+| /blog/water-heater-popping-noise/ | water heater making popping noise (720/10) | Summers, Reddit, ABC, Pippin Brothers, Cool Today, JustAnswer, Quora, Michael & Son, Whitney, ER Services | Summers ~4,000–4,500 | 1,958 | Flush & descaling |
+
+  The popping-noise post stays under the criteria's 2,300-word cap; Summers' page is roughly twice that cap, so the post covers the same H2 topics (noise types, causes, danger, fixes, prevention, repair vs replace, gas vs electric, new heaters, tankless) more tightly.
+- **New primary sources opened:** Minnesota Department of Health hydrogen sulfide page (anode, sulfate-reducing bacteria, fixes incl. chlorination and the 160 °F caution); Arizona ROC license classifications page (license needed if labor and materials exceed $1,000 or a permit is required); A.R.S. § 32-1121; City of Phoenix residential permits; Southwest Gas safety.
+- **Checks:** keyword in title, meta, H1, first 100 words, an H2 and slug (all pass); money-page link in the first 150 words; 3–5 in-text guide links; 3–4 location links; 3–4 glossary links per post; 4–6 sources; FAQs 5; BlogPosting + FAQPage schema; featured images JPG + WebP.
+- **Fixes:** glossary auto-linker now matches terms written with HTML entities (for example T&amp;P); renamed one H2, one CTA and one closing line to avoid repeats; renamed a source title that tripped the "licensed" wording rule. Glossary links site-wide: 105.
+- **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
+- **Semrush units:** 400 (SERPs) + 3,000 (questions) = about 3,400; about 34,960 left.
+- **Expected 404s:** 4 Part C posts (sizing, heat pump & SRP rebate, recirculation wait, expansion tanks).
 
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).

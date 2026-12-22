@@ -30,7 +30,8 @@ def autolink(html_in, limit=4, skip_slugs=()):
             slug = slugify(term)
             if slug in done or slug in skip_slugs:
                 continue
-            pat = re.compile(r"(?<![\w/#-])(" + re.escape(term) + r")(?![\w-])", re.I)
+            esc_term = term.replace("&", "&amp;")
+            pat = re.compile(r"(?<![\w/#-])(" + re.escape(esc_term) + r")(?![\w-])", re.I)
             m = pat.search(text)
             if m:
                 text = text[:m.start()] + f'<a href="/glossary/#{slug}">{m.group(1)}</a>' + text[m.end():]
