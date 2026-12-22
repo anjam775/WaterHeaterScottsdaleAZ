@@ -22,7 +22,9 @@ A running log of every step on this project. Each entry records what was done, t
 | 8a | Build 2, Part A: 5 service pages | Done | 2026-12-21 |
 | 8b | Build 2, Part B: 5 service pages | Done | 2026-12-21 |
 | 9 | Build 3: locations hub + 9 location pages | Done | 2026-12-21 |
-| 10 | Build 4: glossary, blog hub, blog posts | **Next** | – |
+| 10a | Build 4, Part A: blog hub, glossary, 4 posts | Done | 2026-12-21 |
+| 10b | Build 4, Part B: 4 posts | **Next** | – |
+| 10c | Build 4, Part C: 4 posts | Coming | – |
 | 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | Coming | – |
 | 12 | Google Search Console, Bing Webmaster Tools, analytics | Coming | – |
 
@@ -115,6 +117,27 @@ A running log of every step on this project. Each entry records what was done, t
 - **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
 - **Semrush units:** 0 (location volumes from the plan research); about 46,030 left.
 - **Expected 404s:** /blog/, 12 planned blog posts and /glossary/ until Build 4. The site can now be deployed if needed; only blog and glossary links would 404.
+
+### Step 10a: Build 4, Part A — blog hub, glossary, 4 posts (2026-12-21) — Done
+- **Rules:** "Blog Post Criteria & SEO Writing Prompt" doc (Parts 1–12) read and applied.
+- **System:** new `_src/pages_blog.py` (post renderer per Part 5, blog hub grouped by category, glossary with A–Z jump links and DefinedTermSet schema, glossary auto-linker: first mention of up to 4 terms per page, paragraphs only, never inside links or headings; 1200×630 featured image per post as JPG + WebP). Glossary data in `_src/glossary_data.py` (61 terms, each linking to its best page). Posts in `_src/posts_a.py`. Auto-links now also run on service and location pages: 93 glossary links site-wide.
+- **SERP briefs (Semrush US):**
+
+| Post | Keyword (vol/KD) | Top 10 | Strongest competitor (est.) | Our count | Money page |
+|---|---|---|---|---|---|
+| /blog/why-is-my-water-heater-leaking/ | why is my water heater leaking (1,600/29) | Dalmatian Plumbing, 5× Reddit, All Aloha, Triple Play, BestOwnerDirect, Quora, HomeServe | Dalmatian ~1,900–2,100 | 2,186 | Leak repair |
+| /blog/tankless-vs-tank-water-heater/ | tankless vs tank water heater (3,600/10) | Reddit, A. O. Smith, Marrs, Facebook, Action Plumbing, YouTube, 4ABC, Trouble Free, Koala | A. O. Smith ~1,800 | 1,910 | Tankless installation |
+| /blog/scottsdale-hard-water-water-heaters/ | tankless water heater hard water (140/11) + how long does a water heater last with hard water (210/7) | Reddit, Facebook, Chronomite, Watters Plumbing, PM Magazine, forums | Watters ~700 | 1,389 | Flush & descaling |
+| /blog/water-heater-replacement-cost-factors/ | how much does it cost to replace a water heater (1,900/18) | Home Depot, Reddit, Facebook, Paul Bunyan, A. O. Smith, Homewyse, Networx | A. O. Smith ~2,300–2,700 | 2,181 | Replacement |
+
+  Cost post sits just under the criteria's 2,300-word cap; A. O. Smith's length comes largely from its product-line sections, which a referral site does not need.
+- **Question H2s used (Semrush phrase_questions):** is a leaking water heater dangerous (880), what to do when water heater leaks (590), what to do if water heater is leaking from bottom (480), how to fix a leaking water heater (320), who to call for leaking water heater (320), why is my water heater leaking from the bottom (210); how does a tankless water heater work (3,600), how much is a tankless water heater (3,600), how long does a tankless water heater last (720); how long does a water heater last with hard water (210); how much should it cost to replace a water heater (720) and variants.
+- **Checks per post:** keyword in title, meta, H1, first 100 words, an H2 and slug (all pass); money-page link in the first 150 words; 3–5 in-text guide links; 4 location links in the Local note; 4 glossary links; 5–7 sources; author box; 2 related cards; FAQ 5 (FAQPage schema); BlogPosting schema (headline, image, dates, author Organization, wordCount, citation); og:type article + article:published_time; images 47–53 KB JPG, 24–26 KB WebP; HTML 31–37 KB; FK grade 5.5–6.3.
+- **Sources:** City of Scottsdale (handout, hard water fact sheet, drinking water page, permits), City of Tempe water data, SRP rebate page, DOE pages, A. O. Smith (one figure per post, credited by name). Note: energy.gov pages refused direct fetching; their figures (24–34% at ≤41 gal/day, 8–14% at ~86 gal/day, 2–5 GPM, standby loss, lowest-priced tank may cost most to run) were confirmed from energy.gov search results.
+- **Duplicate check:** fixed two repeated lines; remaining repeats are the fixed byline, scope line, author box and card summaries (allowed boilerplate per criteria Part 9).
+- **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
+- **Semrush units:** about 2,800 for Part A (400 SERP + 2,400 questions). Balance now about 37,760; it dropped by about 5,500 between Part A of Build 2 and this step, which may be use elsewhere on the account.
+- **Expected 404s:** 8 planned posts (Parts B and C).
 
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).

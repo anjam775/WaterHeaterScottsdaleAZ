@@ -59,6 +59,12 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.pills a{display:inline-block;border:1px solid #d8e0e8;border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:600;font-size:.93rem}
 .pills a:hover{border-color:#12355b}
 @media (max-width:700px){.two{grid-template-columns:1fr}}
+.post{max-width:820px}.posthead{padding-top:24px}.cat{font-weight:800;color:#9a3412;text-transform:uppercase;font-size:.85rem;letter-spacing:.04em;margin:0 0 6px}
+.byline{color:#4a5563;font-size:.93rem}.feat{width:100%;height:auto;border-radius:12px;display:block;margin:10px 0 6px}
+.card img{width:100%;height:auto;border-radius:8px;margin:0 0 10px;display:block}
+.authorbox{background:#f2f6fa;border:1px solid #d8e0e8;border-radius:12px;padding:16px 18px;margin:26px 0;font-size:.95rem}
+.finalcta{font-size:1.08rem}.az{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0}.az a{border:1px solid #d8e0e8;border-radius:6px;padding:4px 10px;text-decoration:none;font-weight:700}
+.gloss dt{font-weight:800;margin-top:16px;color:#0b2440}.gloss dd{margin:4px 0 0}
 @media (max-width:960px){
  .fgrid{grid-template-columns:1fr 1fr}
  nav.main .sub{position:static;display:flex;box-shadow:none;border:0;padding:0 0 0 12px;min-width:0}

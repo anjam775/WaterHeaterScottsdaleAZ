@@ -210,7 +210,7 @@ def footer_html():
 
 
 def page(*, url, title, description, h_body, schema_nodes, trail=None, robots="index,follow",
-         og_type="website"):
+         og_type="website", og_image=None, published=None, **_ignored):
     """Return a complete HTML document."""
     canonical = DOMAIN + url
     graph = [n for n in schema_nodes if n]
@@ -234,12 +234,12 @@ def page(*, url, title, description, h_body, schema_nodes, trail=None, robots="i
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:url" content="{canonical}">
-<meta property="og:image" content="{DOMAIN}/assets/og-image.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="{DOMAIN}{og_image or '/assets/og-image.png'}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">{f'<meta property="article:published_time" content="{published}">' if published else ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
 <meta name="twitter:description" content="{esc(description)}">
-<meta name="twitter:image" content="{DOMAIN}/assets/og-image.png">
+<meta name="twitter:image" content="{DOMAIN}{og_image or '/assets/og-image.png'}">
 <meta name="theme-color" content="#12355b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
