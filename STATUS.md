@@ -7,10 +7,10 @@
 
 | | Step | State |
 |---|---|---|
-| Previous | Step 10a: Build 4, Part A — blog hub, glossary, 4 posts | Done |
-| Current | Step 10b: Build 4, Part B — permit, pilot light, rotten-egg smell, popping noise | Done, audit 0 issues |
-| Next | Step 10c: Build 4, Part C — sizing, heat pump & SRP rebate, recirculation wait, expansion tanks | Ready to start |
-| Coming | Step 11: final audit (0 broken links), phone swap, Resend setup, Cloudflare Pages deploy | After Part C |
+| Previous | Step 10b: Build 4, Part B — permit, pilot light, rotten-egg smell, popping noise | Done |
+| Current | Step 10c: Build 4, Part C — sizing, heat pump & SRP rebate, recirculation wait, expansion tanks | Done, audit 0 issues |
+| Next | Step 11: launch prep — final audit, phone swap, Resend setup, Cloudflare Pages deploy | Ready to start |
+| Coming | Step 12: Search Console, Bing Webmaster Tools, analytics | After deploy |
 
 ## Build progress
 
@@ -22,8 +22,8 @@
 | Build 3 | Locations hub + 9 location pages | **Done** (2026-12-21) |
 | Build 4 | Part A: blog hub, glossary, 4 posts | **Done** (2026-12-21) |
 | Build 4 | Part B: 4 posts | **Done** (2026-12-21) |
-| Build 4 | Part C: 4 posts | Next |
-| Launch | Final audit (0 broken links), phone swap, Resend setup, Cloudflare Pages deploy, GSC/Bing/analytics | Not started |
+| Build 4 | Part C: 4 posts | **Done** (2026-12-21) |
+| Launch | Final audit, phone swap, Resend setup, Cloudflare Pages deploy, GSC/Bing/analytics | Next |
 
 ## Working rules
 - Update RECORD-REGISTER.md and STATUS.md after every step or build.
@@ -34,7 +34,7 @@
 - Build: `python3 _src/build.py` writes the site to `/public`. Audit: `python3 _src/audit.py`.
 - Cloudflare Pages: connect the repo, leave the build command empty, set the build output directory to `public`. The `functions/` folder at the repo root deploys the `/api/lead` form handler.
 - Cloudflare variables for the form: RESEND_API_KEY (secret), LEAD_TO_EMAIL, LEAD_FROM_EMAIL (sender on a Resend-verified domain).
-- Deployable now if needed: only the 4 planned Part C posts return 404.
+- All planned pages are built (43 indexable + 404); no expected 404s remain. Ready to deploy once the open items below are settled.
 
 ## Open items (owner)
 - Real phone number (placeholder (800) 555-0199).

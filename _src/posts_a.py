@@ -184,7 +184,7 @@ POSTS.append(dict(
 <p>Tanks are simple, familiar to installers and usually a direct swap for the old heater, with no new gas line or venting needed.</p>"""),
         ("Which is more energy efficient?",
          """<p>Tankless is usually more efficient, but the gap depends on how much hot water you use. The Department of Energy says tankless heaters can be 24% to 34% more energy efficient for homes using 41 gallons or less of hot water a day. For heavy users, around 86 gallons a day, the gain drops to 8% to 14%. Efficiency is printed on the label as the <strong>Uniform Energy Factor (UEF)</strong>.</p>
-<p>For all-electric homes, a third option often beats both: a <a href="/services/heat-pump-water-heater/">heat pump water heater</a>, which the Department of Energy says can be two to three times more efficient than a standard electric tank.</p>"""),
+<p>For all-electric homes, a third option often beats both: a <a href="/services/heat-pump-water-heater/">heat pump water heater</a>, which the Department of Energy says can be two to three times more efficient than a standard electric tank. See <a href="/blog/heat-pump-water-heater-srp-rebate/">whether heat pump water heaters are worth it</a>.</p>"""),
         ("Will a tankless heater run out of hot water?",
          """<p>No, a correctly sized tankless heater supplies hot water continuously, but only up to its flow rate. If demand exceeds that rate, the water cools. Sizing is by gallons per minute at your <strong>temperature rise</strong>, the gap between incoming water and the temperature you want. Large homes sometimes use two units. See <a href="/blog/what-size-water-heater/">what size water heater you need</a>.</p>"""),
         ("How long does a tankless water heater last?",
@@ -208,7 +208,7 @@ POSTS.append(dict(
 </tbody></table></div>"""),
         ("Common myths about tankless and tank water heaters",
          """<ul class="checks">
-<li><strong>"Tankless means instant hot water."</strong> It heats instantly, but water still travels the pipe. A <a href="/services/hot-water-recirculation-pump/">recirculation pump</a> shortens the wait.</li>
+<li><strong>"Tankless means instant hot water."</strong> It heats instantly, but water still travels the pipe; see <a href="/blog/hot-water-recirculation-wait-time/">why hot water takes time to arrive</a>.</li>
 <li><strong>"Tankless pays for itself right away."</strong> Payback depends on use and energy prices and can take years.</li>
 <li><strong>"Tanks are outdated."</strong> Modern tanks are reliable, simple to service and the lowest-cost choice for many homes.</li>
 <li><strong>"Switching is a simple swap."</strong> Conversions often need gas line, venting and condensate work.</li>
@@ -304,7 +304,7 @@ POSTS.append(dict(
          """<ol class="steps">
 <li><strong>Flush the tank.</strong> The city's handout recommends draining at least 5 gallons from the drain valve every six months in high-mineral areas. A full flush once a year is common in hard water.</li>
 <li><strong>Replace the drain valve.</strong> The handout suggests a brass ball valve, which drains sediment more easily than a plastic valve.</li>
-<li><strong>Check the anode rod.</strong> Replace it every 3 to 4 years, the handout says, and sooner if your water is softened.</li>
+<li><strong>Check the anode rod.</strong> Replace it every 3 to 4 years, the handout says, and sooner if your water is softened. A sulfur smell is another anode clue; see <a href="/blog/hot-water-smells-like-rotten-eggs/">why hot water smells like rotten eggs</a>.</li>
 <li><strong>Descale tankless units.</strong> Plan on at least once a year, through the isolation valves, and clean the inlet filter.</li>
 <li><strong>Set a sensible temperature.</strong> The city suggests 120 to 125 °F. Hotter water speeds up scale.</li>
 <li><strong>Consider water treatment.</strong> A softener or a scale-control filter slows the problem at the source.</li>
@@ -407,7 +407,7 @@ POSTS.append(dict(
 <li><strong>Garage elevation:</strong> gas ignition sources and electric elements at least 18 inches above a garage floor, which may need a stand.</li>
 <li><strong>Gas connector and venting:</strong> an approved gas valve and connector, and venting with a collar and enough combustion air.</li>
 <li><strong>Shutoff valve and unions:</strong> a shutoff on the cold inlet and unions within 12 inches of the heater.</li>
-<li><strong>Expansion tank:</strong> needed in many homes with a pressure regulator or check valve.</li>
+<li><strong>Expansion tank:</strong> needed in many homes with a pressure regulator or check valve; read <a href="/blog/expansion-tank-relief-valve-guide/">what an expansion tank does</a>.</li>
 <li><strong>Drain pan:</strong> recommended where a leak could damage finished floors or ceilings.</li>
 <li><strong>Haul-away:</strong> removing and disposing of the old tank.</li>
 </ul>"""),
@@ -427,7 +427,7 @@ POSTS.append(dict(
         ("Tankless and heat pump replacement costs",
          """<p>Replacing an old tankless unit with a new one is usually simpler than a first-time conversion, because the gas line, venting and isolation valves may already be in place. A first-time tank-to-tankless conversion is where costs climb: the gas line may need upsizing from the meter, and the old metal vent cannot simply be reused. Heat pump water heaters need floor space, airflow, a condensate drain and often a 240-volt circuit, though some newer 120-volt models plug into a standard outlet. Check SRP's rebate rules before buying.</p>"""),
         ("Should you repair or replace?",
-         """<p>Repair usually wins when the tank is sound and one part failed: a thermocouple, element, thermostat, relief valve or drain valve. Replacement wins when the tank body leaks, the heater is past about 12 years, or repairs keep coming. A tank leak cannot be repaired; see <a href="/blog/why-is-my-water-heater-leaking/">why water heaters leak</a>. If a costly part such as a gas control valve fails on an older heater, compare that repair with replacement.</p>"""),
+         """<p>Repair usually wins when the tank is sound and one part failed: a thermocouple (the usual reason a <a href="/blog/pilot-light-keeps-going-out/">pilot light keeps going out</a>), element, thermostat, relief valve or drain valve. Replacement wins when the tank body leaks, the heater is past about 12 years, or repairs keep coming. A tank leak cannot be repaired; see <a href="/blog/why-is-my-water-heater-leaking/">why water heaters leak</a>. If a costly part such as a gas control valve fails on an older heater, compare that repair with replacement.</p>"""),
         ("Upfront price vs operating cost",
          """<p>The cheapest heater to buy is not always the cheapest to own. The U.S. Department of Energy warns that the lowest-priced storage water heater may be the most expensive to operate and maintain over its lifetime, and that an oversized unit raises both the purchase price and standby energy costs. Compare the <strong>Uniform Energy Factor (UEF)</strong> on each model's label; a higher UEF means lower running costs for the same hot water.</p>
 <p>Heat pump water heaters show this most clearly. They cost more upfront, but the Department of Energy says they can be two to three times more efficient than conventional electric heaters.</p>"""),
@@ -442,7 +442,7 @@ POSTS.append(dict(
 <li><strong>Replace before it fails:</strong> planned replacement avoids water damage and rushed decisions.</li>
 <li><strong>Keep the same type and spot:</strong> like-for-like swaps need the least extra work.</li>
 <li><strong>Size correctly:</strong> do not pay for capacity you will not use.</li>
-<li><strong>Check rebates:</strong> SRP's heat pump water heater rebate is currently $500 for eligible customers and models.</li>
+<li><strong>Check rebates:</strong> SRP's heat pump water heater rebate is currently $500 for eligible customers and models; see the <a href="/blog/heat-pump-water-heater-srp-rebate/">heat pump water heater guide</a>.</li>
 <li><strong>Compare written estimates:</strong> make sure each includes the permit, code items, haul-away and warranty.</li>
 <li><strong>Maintain the new heater:</strong> flushing and anode checks protect your investment in Scottsdale's hard water.</li>
 </ul>"""),

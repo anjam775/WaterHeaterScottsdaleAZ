@@ -115,7 +115,7 @@ PAGES.append(dict(
                 "Closing the cold-water shutoff and turning off the gas or breaker in a leak", "Gathering your hot water needs for sizing"],
          "pro": ["The tank itself is leaking", "The replacement involves gas lines, venting or new wiring", "You are switching to tankless or heat pump",
                  "A permit is needed, which is true of every Scottsdale replacement", "You smell gas or see scorch marks near the burner"]},
-    legal="""<p>The City of Scottsdale lists water heater replacement, gas or electric, under its minimum plumbing permit. The homeowner or a licensed contractor can obtain it, and the city says work done without a required permit is fined at double the permit fee.</p>
+    legal="""<p>The City of Scottsdale lists water heater replacement, gas or electric, under its minimum plumbing permit. The homeowner or a licensed contractor can obtain it, and the city says work done without a required permit is fined at double the permit fee. Read <a href="/blog/scottsdale-water-heater-permit/">the Scottsdale water heater permit guide</a>.</p>
 <p>Arizona plumbing contractors are licensed by the Arizona Registrar of Contractors (ROC). Residential plumbing falls under the R-37 and R-37R classes, and dual CR-37 covers residential and commercial work. Check the contractor's ROC number on the ROC website before signing.</p>
 <p>Homeowners insurance usually treats the heater itself as a maintenance item, while sudden water damage from a burst tank may be covered depending on the policy. Take photos and call your insurer early if water reached floors or walls.</p>""",
     local=("Replacements are common in older parts of town, such as <a href=\"/locations/old-town-south-scottsdale/\">Old Town and South Scottsdale</a>, "
@@ -431,7 +431,8 @@ PAGES.append(dict(
 <li><strong>Magnesium anodes</strong> are common on new heaters but can react with bacteria to cause a rotten-egg smell.</li>
 <li><strong>Aluminum or aluminum-zinc anodes</strong> are often used to reduce that smell, as the city's handout notes.</li>
 <li><strong>Powered anodes</strong> use a small electrical current, do not wear away, and are another fix for odor.</li>
-</ul>"""),
+</ul>
+<p>More on odor in <a href="/blog/hot-water-smells-like-rotten-eggs/">why hot water smells like rotten eggs</a>.</p>"""),
         ("Tankless descaling in hard water",
          """<p>Tankless heaters do not collect sediment the way tanks do, but scale builds inside their heat exchangers. Descaling uses the <strong>isolation valves</strong> on the hot and cold lines: the valves are closed, hoses are connected to the service ports, and a small pump circulates a descaling solution or food-grade white vinegar through the unit. The unit is then rinsed with clean water and returned to service. The inlet filter screen is cleaned at the same time.</p>
 <p>In Scottsdale, plan on descaling at least once a year without water treatment, and follow the manufacturer's schedule. Units that show scale codes, weak flow or fluctuating temperature are overdue. See <a href="/services/tankless-water-heater-repair/">tankless water heater repair</a> for codes that do not clear after descaling.</p>"""),

@@ -24,8 +24,8 @@ A running log of every step on this project. Each entry records what was done, t
 | 9 | Build 3: locations hub + 9 location pages | Done | 2026-12-21 |
 | 10a | Build 4, Part A: blog hub, glossary, 4 posts | Done | 2026-12-21 |
 | 10b | Build 4, Part B: 4 posts | Done | 2026-12-21 |
-| 10c | Build 4, Part C: 4 posts | **Next** | – |
-| 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | Coming | – |
+| 10c | Build 4, Part C: 4 posts | Done | 2026-12-21 |
+| 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | **Next** | – |
 | 12 | Google Search Console, Bing Webmaster Tools, analytics | Coming | – |
 
 ## Log
@@ -156,6 +156,24 @@ A running log of every step on this project. Each entry records what was done, t
 - **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
 - **Semrush units:** 400 (SERPs) + 3,000 (questions) = about 3,400; about 34,960 left.
 - **Expected 404s:** 4 Part C posts (sizing, heat pump & SRP rebate, recirculation wait, expansion tanks).
+
+### Step 10c: Build 4, Part C — 4 posts (2026-12-21) — Done
+- **Posts:** `_src/posts_c.py`; wired into `_src/build.py`.
+
+| Post | Keyword (vol/KD) | Strongest competitor (est.) | Our count | Money page |
+|---|---|---|---|---|
+| /blog/what-size-water-heater/ | what size water heater do i need (1,600/26) | A.O. Smith ~2,700 | 2,027 | Replacement / tankless installation |
+| /blog/heat-pump-water-heater-srp-rebate/ | are heat pump water heaters worth it (320/19); heat pump water heater rebate (880/36) | NYSERDA ~950 | 1,392 | Heat pump |
+| /blog/hot-water-recirculation-wait-time/ | how long does it take to get hot water (140/11) | Bradford White ~700–800 | 1,456 | Recirculation pump |
+| /blog/expansion-tank-relief-valve-guide/ | what does an expansion tank do on a water heater (480/34); relief valve dripping (1,000/22) | InterNACHI ~650–700 | 1,355 | Expansion tank & relief valve |
+
+  The sizing post stays under the 2,300-word cap; added sections on recovery rate, electric tankless sizing, physical fit, two-heater homes and heat pump sizing to cover the A.O. Smith topics.
+- **New primary sources:** NYSERDA heat pump water heater page, A.O. Smith sizing guide, EPA/ENERGY STAR water heater pages, DOE Building America and DOE hot water pipe pages, InterNACHI expansion tank article. Some energy.gov pages refused direct fetch; figures confirmed via search results.
+- **Internal links:** added in-text links to the new posts from older posts and service pages (tankless vs tank, cost, hard water, popping, permit; replacement, flush, recirculation, expansion tank, heat pump and gas service pages). Every service, location and blog page now has 3+ in-text inbound links.
+- **Checks:** keyword in title, meta, H1, first 100 words and an H2 (all pass); 3–5 guide links, 4 location links, 3–4 glossary links per post; no repeated 14+ word paragraphs except allowed card summaries.
+- **Self-audit:** 0 issues, 0 broken internal links; browser test at 360/768/1280 px: no issues.
+- **Semrush units:** about 31,610 left.
+- **Site now:** 43 indexable pages + 404; all 12 planned posts live. No expected 404s remain.
 
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).

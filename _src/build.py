@@ -20,6 +20,7 @@ import locations_data  # noqa: E402
 import pages_blog  # noqa: E402
 import posts_a  # noqa: E402
 import posts_b  # noqa: E402
+import posts_c  # noqa: E402
 
 
 def write(rel, content, mode="w"):
@@ -47,7 +48,7 @@ def main():
     loc_pages = [pages_locations.render(p) for p in locations_data.PAGES] + [pages_locations.hub(locations_data.PAGES)]
     for d in svc_pages + loc_pages:
         d["h_body"] = pages_blog.autolink(d["h_body"])
-    posts = posts_a.POSTS + posts_b.POSTS
+    posts = posts_a.POSTS + posts_b.POSTS + posts_c.POSTS
     all_posts = {p["slug"]: p for p in posts}
     post_pages = [pages_blog.render_post(p, all_posts) for p in posts]
     for d in post_pages:

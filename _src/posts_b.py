@@ -74,7 +74,7 @@ POSTS.append(dict(
 <tr><td>Cave Creek</td><td>Town of Cave Creek</td><td>Check with the town</td></tr>
 </tbody></table></div>"""),
         ("Permits for tankless and heat pump conversions",
-         """<p>Switching to a <a href="/services/tankless-water-heater-installation/">tankless</a> or <a href="/services/heat-pump-water-heater/">heat pump</a> heater is still a water heater replacement, but it often adds gas piping, venting or electrical work that may need its own review. Ask the provider which permits apply to the whole job, not just the heater. Compare the two options in <a href="/blog/tankless-vs-tank-water-heater/">tankless vs tank water heaters</a>.</p>"""),
+         """<p>Switching to a <a href="/services/tankless-water-heater-installation/">tankless</a> or <a href="/services/heat-pump-water-heater/">heat pump</a> heater is still a water heater replacement, but it often adds gas piping, venting or electrical work that may need its own review. Ask the provider which permits apply to the whole job, not just the heater. Compare the options in <a href="/blog/tankless-vs-tank-water-heater/">tankless vs tank water heaters</a> and the <a href="/blog/heat-pump-water-heater-srp-rebate/">heat pump water heater and SRP rebate guide</a>.</p>"""),
         ("How to make the permit and inspection go smoothly",
          """<ol class="steps">
 <li><strong>Hire a licensed contractor</strong> and check the ROC number.</li>
@@ -387,7 +387,7 @@ POSTS.append(dict(
 <li><strong>Check the anode rod</strong> every 3 to 4 years.</li>
 <li><strong>Keep the temperature moderate:</strong> hotter water speeds up scaling.</li>
 <li><strong>Consider water treatment:</strong> a softener or scale filter slows sediment.</li>
-<li><strong>Control pressure:</strong> an expansion tank and a working regulator reduce banging and relief valve stress.</li>
+<li><strong>Control pressure:</strong> an expansion tank and a working regulator reduce banging and relief valve stress; see <a href="/blog/expansion-tank-relief-valve-guide/">expansion tanks and relief valves</a>.</li>
 </ul>"""),
         ("Repair or replace a noisy water heater?",
          """<p>If the heater is fairly new and the noise fades after a flush, keep it and flush on schedule. If it is past 10 to 12 years, still rumbles after flushing, runs out of hot water quickly or shows rust or leaks, replacement is usually the better value. That is also a good time to decide whether a tank, tankless or heat pump water heater fits your home best.</p>"""),
