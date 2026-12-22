@@ -1,6 +1,6 @@
 # Scottsdale Heater Pros: Site Plan (for owner approval)
 
-**Status:** PLAN mode, waiting for approval. No pages are built until this plan is approved.
+**Status:** Approved 2026-12-21 (owner decisions in section 11). Build 1 done.
 **Prepared:** 2026-12-21
 **Rules followed:** "Local Service Site SEO Criteria & AI Prompt" (Parts 1–13)
 
@@ -179,7 +179,7 @@ Fountain Hills (85268) has demand but **no payout row** in the coverage data, an
 | Trust & legal | /about/, /contact/, /disclaimer/, /editorial-policy/, /privacy-policy/, /terms/, /accessibility/ | – |
 | Utility | /404.html, /sitemap.xml, /robots.txt | – |
 
-**Totals:** 1 home page, 10 service pages, 7 location pages, 2 hubs, a blog hub, a glossary, 7 trust and legal pages, and utility files.
+**Totals:** 1 home page, 10 service pages, 9 location pages (Fountain Hills and Tempe added), 2 hubs, a blog hub, a glossary, 7 trust and legal pages, and utility files.
 
 **Cannibalization guards:**
 - The home page owns general "water heater repair Scottsdale" (tank repair symptoms and diagnosis). Specific repair types (gas, electric, tankless, leaks) each have their own page and the home page summarizes and links to them.
@@ -252,10 +252,10 @@ Blog posts will follow the "Blog Post Criteria & SEO Writing Prompt" doc.
 - Arizona Administrative Code R4-9-103 / R4-9-104 (ROC plumbing classifications); Arizona AG data-breach FAQ; SRP heat pump water heater rebate pages.
 - Competitor pages fetched Dec 21, 2026.
 
-## 11. Open decisions for the owner
-1. Approve the sitemap (10 services, 7 locations), or add or remove pages.
-2. Add Fountain Hills (no payout row) or Tempe ($68.75)?
-3. Social icons: none until real profiles exist (criteria rule), or default-link icons?
-4. Contact form: include one (Resend, leads sold to other buyers) or calls only?
-5. Owner name for the privacy, terms and accessibility pages.
-6. Business email: none, or provide one.
+## 11. Owner decisions (2026-12-21)
+1. Sitemap: left to Claude; kept 10 services as planned.
+2. Fountain Hills and Tempe: added, so there are **9 location pages** (/locations/fountain-hills/, /locations/tempe/).
+3. Social icons: yes, with platform home-page links until real profiles exist.
+4. Contact form + calls: yes (Resend via a Cloudflare Pages Function, LEAD_TO_EMAIL).
+5. Owner name for legal pages: Anjam Javed.
+6. Business email: none yet.
