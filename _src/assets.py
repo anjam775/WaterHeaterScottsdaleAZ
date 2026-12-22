@@ -54,6 +54,11 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .frow.check{display:flex;gap:10px;align-items:flex-start}.frow.check input{width:auto;margin-top:6px}.frow.check label{font-weight:400;font-size:.95rem}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .fstatus{font-weight:700;margin:12px 0 0}.fstatus.err{color:#9a3412}.fstatus.ok{color:#14532d}.small{font-size:.92rem;color:#4a5563}
+.hero.svc{padding:36px 0 30px}.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}.two h3{margin-top:8px}
+.localnote{background:#fff6ef;border-left:5px solid #c2410c;padding:14px 18px;border-radius:8px;margin:26px 0}
+.pills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}.pills a{display:inline-block;border:1px solid #d8e0e8;border-radius:999px;padding:6px 12px;text-decoration:none;font-weight:600;font-size:.93rem}
+.pills a:hover{border-color:#12355b}
+@media (max-width:700px){.two{grid-template-columns:1fr}}
 @media (max-width:960px){
  .fgrid{grid-template-columns:1fr 1fr}
  nav.main .sub{position:static;display:flex;box-shadow:none;border:0;padding:0 0 0 12px;min-width:0}

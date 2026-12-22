@@ -19,7 +19,8 @@ A running log of every step on this project. Each entry records what was done, t
 | 5 | Record register and STATUS.md set up | Done | 2026-12-21 |
 | 6 | Owner answers the plan's open decisions and approves PLAN.md | Done | 2026-12-21 |
 | 7 | Build 1: home, services hub, about, contact (form), legal pages, technical files | Done | 2026-12-21 |
-| 8 | Build 2: 10 service pages (in parts, benchmarked page by page) | **Next** | – |
+| 8a | Build 2, Part A: 5 service pages | Done | 2026-12-21 |
+| 8b | Build 2, Part B: 5 service pages | **Next** | – |
 | 9 | Build 3: locations hub + 9 location pages | Coming | – |
 | 10 | Build 4: glossary, blog hub, blog posts | Coming | – |
 | 11 | Final audit (0 issues), phone swap, Cloudflare Pages deployment | Coming | – |
@@ -76,6 +77,18 @@ A running log of every step on this project. Each entry records what was done, t
 - **Technical:** robots.txt, sitemap.xml (built indexable pages only), _headers (cache, security headers, CSP, noindex on *.pages.dev), _redirects, web manifest.
 - **Self-audit:** `python3 _src/audit.py` → 0 issues (banned wording, first-person, "licensed" rule, one H1, heading order, JSON-LD, unique titles ≤60 and metas ≤155). Browser test at 360/768/1280 px: no horizontal scroll, no console errors; form validation message works.
 - **Expected 404s until later builds:** links to the 10 service pages, the locations hub and 9 location pages, the blog and the glossary. Do not deploy publicly before Build 3.
+
+### Step 8a: Build 2, Part A — 5 service pages (2026-12-21) — Done
+- **Pages:** /services/water-heater-replacement/, /services/tankless-water-heater-installation/, /services/tankless-water-heater-repair/, /services/water-heater-flush-descaling/, /services/water-heater-leak-repair/.
+- **Template:** new `_src/pages_services.py` renderer following criteria Part 4 (H1, lead + call, quick answer, what's included, table, process, competitor-gap sections, cost factors, DIY vs pro, Arizona rules, local note, FAQ, sources + last reviewed, related services, "near you" pills to all 9 areas, helpful guides). Page data in `_src/services_a.py`. Planned blog slugs added to `common.py` (BLOG) so guide cards link to Build 4 posts.
+- **Benchmark (Semrush top 10 + fetched pages):** "water heater replacement scottsdale" and "water heater installation scottsdale" top 10 = Water Heaters 4 Less, Yelp, AZ Family Plumbing (550–650 words), Water Heater Pete (~1,000), waterheatersonly, Thumbtack, Mr. Rooter (900–1,000), BBB, Facebook, Scottsdale Plumbing (~180). "tankless water heater installation scottsdale" top 10 includes Exclusively Tankless (~1,000) and Tankless Pros AZ (1,300–1,500). Semrush had **no data** for "tankless water heater repair scottsdale", "water heater maintenance scottsdale" and "water heater leaking scottsdale", so those pages were benchmarked against the main Scottsdale water heater results (criteria rule). Also checked Howard Air installation page (600–700).
+- **Gaps covered:** first-hour rating and UEF sizing (DOE), GPM and temperature rise, gas line sizing and BTU input, condensing vs non-condensing venting, condensate and neutralizers, isolation valves, Scottsdale hardness by area, the city handout's code items (T&P discharge line, 18-inch garage rule, location limits, unions, shutoff), anode rod types, thermal expansion and pressure regulators, error codes (incl. Rinnai LC), minimum flow, cold-water sandwich, crossovers, drain pans and leak sensors, ROC license classes (R-37, R-37R gas piping, CR-37, water conditioning class), insurance notes.
+- **Term coverage:** replacement 22/22, tankless installation 21/21, tankless repair 18/18, flush & descaling 18/18, leak repair 17/17.
+- **Length (content before sources/auto sections):** replacement 1,972; tankless installation 1,797; flush & descaling 1,663; tankless repair 1,588; leak repair 1,518. Override of the 1,000–1,500 rule: every page is longer than the strongest competitor (about 1,500), in line with the criteria doc's 1,269–1,873 precedent.
+- **Schema:** WebPage (about, mentions, citation) + Service (serviceType, provider, areaServed, availableChannel) + BreadcrumbList + FAQPage on each page.
+- **Self-audit:** 0 issues; browser test at 360/768/1280 px: no horizontal scroll, no console errors.
+- **Semrush units:** 400 for Part A (about 46,030 left).
+- **Expected 404s:** Part B service pages, locations, blog posts and glossary until later builds.
 
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).

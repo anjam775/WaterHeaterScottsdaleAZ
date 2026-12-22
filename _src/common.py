@@ -357,3 +357,20 @@ def cta_box(text, sub=""):
 def clean(node):
     """Drop keys whose value is None (keeps JSON-LD tidy)."""
     return {k: v for k, v in node.items() if v is not None}
+
+
+# Planned blog posts (Build 4). Cards link here before the posts exist; they 404 until Build 4.
+BLOG = {
+    "scottsdale-hard-water-water-heaters": ("How Scottsdale's hard water affects your water heater", "Hardness by area and what it does to tanks and tankless units."),
+    "tankless-vs-tank-water-heater": ("Tankless vs tank water heaters for Scottsdale homes", "Cost, space, hot water supply and hard-water care compared."),
+    "water-heater-replacement-cost-factors": ("What affects water heater replacement cost", "The parts, code items and choices that move the price."),
+    "scottsdale-water-heater-permit": ("Do you need a permit to replace a water heater in Scottsdale?", "What the city requires and what the inspector checks."),
+    "why-is-my-water-heater-leaking": ("Why is my water heater leaking?", "Top, bottom, relief valve and drain valve leaks explained."),
+    "pilot-light-keeps-going-out": ("Water heater pilot light keeps going out: causes", "Thermocouples, drafts, venting and gas supply."),
+    "hot-water-smells-like-rotten-eggs": ("Why does my hot water smell like rotten eggs?", "Anode rods, bacteria and how the smell is fixed."),
+    "water-heater-popping-noise": ("Popping and rumbling: what water heater noises mean", "Sediment, scale and when noise means trouble."),
+    "what-size-water-heater": ("What size water heater do I need?", "Gallons, first-hour rating and tankless flow rate."),
+    "heat-pump-water-heater-srp-rebate": ("Heat pump water heaters in Valley garages and the SRP rebate", "How they work in hot garages and how the rebate works."),
+    "hot-water-recirculation-wait-time": ("How long it takes to get hot water, and how recirculation helps", "Why far taps run cold and the fixes."),
+    "expansion-tank-relief-valve-guide": ("Expansion tanks and relief valves: what they do", "Thermal expansion, pressure and safety valves."),
+}

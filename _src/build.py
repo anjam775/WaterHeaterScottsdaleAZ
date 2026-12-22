@@ -12,6 +12,8 @@ from common import page, DOMAIN, BRAND, LAST_REVIEWED_ISO  # noqa: E402
 import pages_home  # noqa: E402
 import pages_support  # noqa: E402
 import assets  # noqa: E402
+import pages_services  # noqa: E402
+import services_a  # noqa: E402
 
 
 def write(rel, content, mode="w"):
@@ -35,13 +37,15 @@ def main():
 
     home = dict(url=pages_home.URL, title=pages_home.TITLE, description=pages_home.DESC,
                 h_body=pages_home.body(), schema_nodes=pages_home.schema(), trail=None)
-    for d in [home] + [fn() for fn in pages_support.ALL]:
+    svc_pages = [pages_services.render(p) for p in services_a.PAGES]
+    for d in [home] + svc_pages + [fn() for fn in pages_support.ALL]:
         write(out_path(d["url"]), page(**d))
         if d.get("robots", "index,follow").startswith("index"):
             built.append(d["url"])
 
     # sitemap: only pages that exist
     prio = {"/": "1.0", "/services/": "0.8"}
+    prio.update({d["url"]: "0.9" for d in svc_pages})
     urls = "".join(
         f"<url><loc>{DOMAIN}{u}</loc><lastmod>{LAST_REVIEWED_ISO}</lastmod><priority>{prio.get(u, '0.3')}</priority></url>"
         for u in built)
