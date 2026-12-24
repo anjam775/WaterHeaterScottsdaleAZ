@@ -175,6 +175,11 @@ A running log of every step on this project. Each entry records what was done, t
 - **Semrush units:** about 31,610 left.
 - **Site now:** 43 indexable pages + 404; all 12 planned posts live. No expected 404s remain.
 
+### Step 10d: Phone menu fix (2026-12-24) — Done
+- **Problem:** the open phone menu was longer than the screen and could not scroll, so every link below the services list, Contact included, was out of reach.
+- **Fix:** the menu now scrolls inside the screen (`nav.main.open` in `_src/common.py`), with space at the end so the call bar does not cover the last link. All pages rebuilt; no page content changed.
+- **Checks:** last menu link reached and clicked at 360, 390, 768 px and in landscape; audit 0 issues.
+
 ## Open items (owner)
 1. Real phone number (placeholder (800) 555-0199 until then; swap PHONE_DISPLAY and PHONE_TEL in `_src/common.py`).
 2. Confirm the domain waterheaterrepairscottsdaleaz.us is purchased.

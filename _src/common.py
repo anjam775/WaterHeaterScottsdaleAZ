@@ -129,7 +129,7 @@ h3{font-size:1.2rem;margin:26px 0 8px}
 .chips li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.92rem;font-weight:600;color:var(--navy-d)}
 .menu-toggle{display:none}
 @media (max-width:960px){
- nav.main{display:none}nav.main.open{display:block;position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 16px}
+ nav.main{display:none}nav.main.open{display:block;position:absolute;left:0;right:0;top:66px;background:#fff;border-bottom:1px solid var(--line);padding:8px 20px 90px;max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overflow-y:auto;overscroll-behavior:contain}
  nav.main.open ul{flex-direction:column;align-items:stretch}
  .menu-toggle{display:inline-flex;background:#fff;border:2px solid var(--navy);color:var(--navy-d);border-radius:8px;padding:8px 12px;font-weight:700}
  .hcall{display:none}.hero .grid{grid-template-columns:1fr}.hero-art{display:none}

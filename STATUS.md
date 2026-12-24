@@ -1,6 +1,6 @@
 # Scottsdale Heater Pros: Status
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-24
 **Full log:** see RECORD-REGISTER.md
 
 ## At a glance
@@ -9,6 +9,7 @@
 |---|---|---|
 | Previous | Step 10b: Build 4, Part B — permit, pilot light, rotten-egg smell, popping noise | Done |
 | Current | Step 10c: Build 4, Part C — sizing, heat pump & SRP rebate, recirculation wait, expansion tanks | Done, audit 0 issues |
+| Fix | Step 10d: phone menu now scrolls, so Locations, Blog and Contact can be reached on phones | Done 2026-12-24 |
 | Next | Step 11: launch prep — final audit, phone swap, Resend setup, Cloudflare Pages deploy | Ready to start |
 | Coming | Step 12: Search Console, Bing Webmaster Tools, analytics | After deploy |
 
